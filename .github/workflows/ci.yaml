@@ -84,7 +84,7 @@ jobs:
         env:
           # setup-task adds the v itself, so the value is the bare version.
           # renovate: datasource=github-releases depName=go-task/task extractVersion=^v(?<version>.+)$
-          TASK_VERSION: 3.54.0
+          TASK_VERSION: 3.55.0
         with:
           version: ${{ env.TASK_VERSION }}
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115  # v6.1.1
