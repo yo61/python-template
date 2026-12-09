@@ -1,6 +1,13 @@
-import { docs } from 'collections/server';
 import { loader } from 'fumadocs-core/source';
+import { defineDocs } from 'fumadocs-mdx/macro';
 import { docsContentRoute, docsImageRoute, docsRoute } from './shared';
+
+const docs = defineDocs({
+  dir: 'content/docs',
+  docs: {
+    async: false,
+  },
+});
 
 // See https://fumadocs.dev/docs/headless/source-api for more info
 export const source = loader({
