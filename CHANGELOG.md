@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.12](https://github.com/yo61/python-template/compare/v0.1.11...v0.1.12) (2026-12-17)
+
+
+### Dependencies
+
+* bump cyclopts from 5.6.0 to 5.7.3 in the uv-production group ([#164](https://github.com/yo61/python-template/issues/164)) ([6c9f004](https://github.com/yo61/python-template/commit/6c9f004085bdef2e0ec133082d14dc88d1a4c7e2))
+
 ## [0.1.11](https://github.com/yo61/python-template/compare/v0.1.10...v0.1.11) (2026-12-09)
 
 
