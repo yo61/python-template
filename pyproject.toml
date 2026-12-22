@@ -8,7 +8,7 @@ license-files = ["LICENSE"]
 requires-python = ">=3.11"
 authors = [{ name = "Robin Bowes" }]
 dependencies = [
-    "cyclopts>=5.7.3",
+    "cyclopts>=5.7.6",
 ]
 
 [project.scripts]
@@ -16,11 +16,11 @@ python-template = "pythontemplate.cli:main"
 
 [dependency-groups]
 dev = [
-    "hypothesis>=6.170.34",
+    "hypothesis>=6.175.0",
     "pytest>=9.2.0",
     "pytest-cov>=5",
-    "ruff>=0.17.6",
-    "ty>=1.0.0",
+    "ruff>=0.17.7",
+    "ty>=1.4.0",
 ]
 
 [build-system]
