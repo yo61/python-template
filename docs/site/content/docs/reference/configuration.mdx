@@ -46,6 +46,15 @@ job. Note that plain `uv lock` is *not* the escape hatch it looks like: with
 `uv lock --check`. `task uv:lock` resolves past any mise shim and clears the
 variable for that one command.
 
+## mise.lock
+
+The exact version, download URL and checksum of every tool in `mise.toml`, per
+platform. mise refuses a download that doesn't match, and CI's `mise-action`
+installs with `--locked`, which also fails for a tool the lockfile omits. Run
+`mise lock` after editing `mise.toml`; Renovate updates both files together.
+`uv` is a range in `mise.toml`, and the lockfile holds it at one version until
+`mise lock --bump uv` moves it.
+
 ## .pre-commit-config.yaml
 
 The hooks `prek` runs. `ruff`, `ty` and `pytest` are `local` hooks invoked
