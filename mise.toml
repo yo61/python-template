@@ -5,6 +5,7 @@ uv = "0.13"
 task = "3.55.0"
 node = "26.15.1"
 pnpm = "12.30.1"
+"github:jdx/arbitre" = "3.1.0"
 
 [env]
 # Stop ad-hoc `uv run` from rewriting uv.lock as a side effect. The lockfile
@@ -14,7 +15,7 @@ pnpm = "12.30.1"
 # This value also disables the commands you would reach for to work around it.
 # `uv lock` becomes a no-op that exits 0, and `uv lock --check` degrades to a
 # warning that still exits 0 -- so neither reports drift. `uv sync --locked`,
-# which CI runs, is a hard error here. CI never loads mise, so it sees none of
+# which CI runs, is a hard error here. CI sets `env: false` on mise-action, so it sees none of
 # this. `task uv:lock` lifts UV_FROZEN for exactly one command; use it rather
 # than fighting the variable.
 UV_FROZEN = "1"

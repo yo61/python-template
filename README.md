@@ -70,7 +70,7 @@ task dev:check
 | Commit linting | [`commitlint`](https://commitlint.js.org/) |
 | Docs site | [Fumadocs](https://fumadocs.dev/) |
 
-`mise.toml` pins the versions of `uv`, `task`, `node` and `pnpm` so a fresh
+`mise.toml` pins the versions of `uv`, `task`, `node`, `pnpm` and `arbitre` so a fresh
 clone gets the same toolchain without a separate install step, provided
 `mise` is active in the shell.
 
