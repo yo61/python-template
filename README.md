@@ -72,7 +72,8 @@ task dev:check
 
 `mise.toml` pins the versions of `uv`, `task`, `node`, `pnpm` and `arbitre` so a fresh
 clone gets the same toolchain without a separate install step, provided
-`mise` is active in the shell.
+`mise` is active in the shell. `mise.lock` records each tool's checksum, and mise
+refuses a download that doesn't match.
 
 Ruff bans relative imports outright — `TID` is selected and
 `ban-relative-imports` is set to `all`, so `from .base import X` is rejected
