@@ -28,12 +28,11 @@ requires = ["uv_build>=0.14.0,<0.15.0"]
 build-backend = "uv_build"
 
 [tool.uv]
-# Pins uv to the 0.13 series. `setup-uv` reads `tool.uv.required-version`
+# Pins uv to the 0.14 series. `setup-uv` reads `tool.uv.required-version`
 # (src/version/file-parser.ts), so CI and the sync-lockfile job install the
-# newest uv in range, the series `mise.toml` provides locally. The floor is
-# 0.12.18 only because Dependabot runs that uv and uv enforces this range:
-# decisions/2026-10-21-uv-0.13-bridge-range.md. Raise it to 0.13 when
-# dependabot-core ships uv 0.13.
+# newest uv in range, the series `mise.toml` provides locally. Dependabot runs
+# its own uv, which must also be in range or its Python PRs stop:
+# decisions/2027-01-02-uv-0.14-series.md.
 #
 # Never pin the newest patch. mise hides releases younger than its
 # `minimum_release_age`, so it resolves to a version mise will not install
@@ -41,7 +40,7 @@ build-backend = "uv_build"
 #
 # `uv sync --locked` failing in CI is what catches a lockfile that has
 # drifted; see decisions/2026-10-14-uv-lock-revision-flapping.md.
-required-version = ">=0.12.18,<0.14"
+required-version = ">=0.14,<0.15"
 
 [tool.uv.build-backend]
 # Required. uv_build derives the package directory from the distribution
